@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-comic-paper font-comic-body text-comic-black overflow-x-hidden;
+    background-image: radial-gradient(#e5e5e5 2px, transparent 2px);
+    background-size: 30px 30px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-comic-heading tracking-wider;
+  }
+}
+
+@layer components {
+  .comic-border {
+    @apply border-3 border-comic-black;
+  }
+  
+  .comic-shadow {
+    @apply shadow-comic-hard;
+  }
+
+  .comic-box {
+    @apply bg-white comic-border comic-shadow;
+  }
+
+  .comic-btn {
+    @apply px-6 py-2 font-comic-heading text-xl uppercase tracking-widest 
+           bg-comic-yellow comic-border shadow-comic-hard
+           transition-all duration-100 active:translate-x-[2px] active:translate-y-[2px] active:shadow-comic-hard-sm
+           hover:scale-105 hover:-rotate-1;
+  }
+}
